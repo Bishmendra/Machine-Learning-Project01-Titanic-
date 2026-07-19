@@ -1,0 +1,13 @@
+# Jupyter Notebook artifacts
+.ipynb_checkpoints/
+.virtual_documents/
+__pycache__/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Large or unnecessary files
+*.pkl
+*.joblib
